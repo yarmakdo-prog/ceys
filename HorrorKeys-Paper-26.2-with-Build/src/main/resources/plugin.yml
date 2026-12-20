@@ -1,0 +1,15 @@
+name: HorrorKeys
+version: 1.0.0
+main: ua.horror.keys.HorrorKeys
+api-version: '26.2'
+author: HorrorMap
+description: Five matching keys for a horror map
+commands:
+  hkeys:
+    description: Manage HorrorKeys
+    usage: /hkeys give <player> <key1-key5> | /hkeys bind <key1-key5>
+    permission: horrorkeys.admin
+permissions:
+  horrorkeys.admin:
+    description: Allows giving keys and binding doors
+    default: op
